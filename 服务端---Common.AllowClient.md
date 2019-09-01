@@ -3,7 +3,7 @@ AllowClient属性，位于Common分类下，用于限制连接的客户端。
 
 # 授权模式
 
-## 无限制
+## 模式一：无限制
 
 方法一：配置文件不设置AllowClient属性
 
@@ -11,7 +11,7 @@ AllowClient属性，位于Common分类下，用于限制连接的客户端。
 
 说明：此时，允许所有客户端连入服务器
 
-## 客户端名称
+## 模式二：客户端名称
 
 `[Common]`
 
@@ -19,7 +19,7 @@ AllowClient属性，位于Common分类下，用于限制连接的客户端。
 
 说明：仅允许[ClientName](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/客户端---Common.ClientName)为Name01，Name02和Name03的客户端连接
 
-## 客户端名称+授权码
+## 模式三：客户端名称+授权码
 
 `[Common]`
 
