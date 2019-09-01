@@ -17,7 +17,11 @@ AllowClient属性，位于Common分类下，用于限制连接的客户端。
 
 `AllowClient=Name01,Name02,Name03`
 
-说明：仅允许[ClientName](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/客户端---Common.ClientName)为Name01，Name02和Name03的客户端连接
+说明：
+
+1.使用“,”（英文）分割多个客户端授权
+
+2.仅允许[ClientName](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/客户端---Common.ClientName)为Name01，Name02和Name03的客户端连接
 
 ## 模式三：客户端名称+授权码
 
@@ -27,7 +31,7 @@ AllowClient属性，位于Common分类下，用于限制连接的客户端。
 
 说明：
 
-1.使用“,”（英文）分割多个授权
+1.使用“,”（英文）分割多个客户端授权
 
 2.对“Name01:psw01”说明，当连入的客户端[ClientName](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/客户端---Common.ClientName)为Name01，且[AuthCode](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/客户端---Common.AuthCode)为psw01时，允许连接服务器。
 
