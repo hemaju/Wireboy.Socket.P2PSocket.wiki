@@ -18,7 +18,3 @@
 ### [Proxy_Password](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/客户端---Common.Proxy_Password)
 ## [PortMapItem]
 ### [端口映射](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/客户端---端口映射)
-# 范例
-## [Mstsc远程桌面-3端](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/范例---Mstsc远程桌面-3端)
-## [Mstsc远程桌面-2端](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/范例---Mstsc远程桌面-2端)
-## [Svn服务-2端](https://github.com/bobowire/Wireboy.Socket.P2PSocket/wiki/范例---Svn服务-2端)
